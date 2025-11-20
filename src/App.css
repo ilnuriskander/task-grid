@@ -4,3 +4,32 @@ body,
     height: 100%;
     margin: 0;
 }
+
+.grid-container {
+    width: 700px;
+    height: 400px;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto 200px auto;
+}
+
+.grid-container div:nth-child(1) {
+    background-color: #DAA520;
+}
+ 
+.grid-container div:nth-child(2) { 
+    background-color: #DAA520;
+}
+
+.grid-container div:nth-child(3) {
+    background-color: #DAA520;
+}
+
+.grid-container div:nth-child(4) {
+    background-color: #DAA520;
+}
+
+.grid-container div:nth-child(5) {
+    background-color: #DAA520;
+}
